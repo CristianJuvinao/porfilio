@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <!-- Configuración de codificación y vista -->
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+
+  <!-- Metadatos para SEO y autor -->
+  <meta name="keywords" content="Cristian Juvinao, React, Portafolio">
+  <meta name="author" content="Cristian Juvinao">
+  <meta name="description" content="Portafolio de Cristian Juvinao — Programador y Licenciado en Educación Física" />
+
+  <title>PO — Cristian Juvinao</title>
+  <link rel="shortcut icon" href="img/icons8-portfolio-64.png" type="image/x-icon">
+  <!-- Enlace al CSS principal -->
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/root.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/intro.css">
+  <link rel="stylesheet" href="css/cards.css">
+  <link rel="stylesheet" href="css/footer.css">
+</head>
+
+<body>
+  <!-- ========================= HEADER ========================= -->
+  <header id="home">
+    <div class="brand">
+      <!-- Logo o iniciales -->
+      <div class="logo">CJ</div>
+      <div>
+        <h1>Cristian Juvinao</h1>
+        <p>Programador • 20 años</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================= BOTONES FLOTANTES / FAB ========================= -->
+  <div class="fab-container">
+    <!-- Botones de navegación con íconos -->
+    <button class="fab">
+      <a href="mailto:cdjuvinao@mail.uniatlantico.edu.co" title="Enviar correo" target="_blank">
+        <img src="img/icons8-gmail-nuevo-48.webp" alt="Gmail" />
+      </a>
+    </button>
+    <button class="fab">
+      <a href="https://www.linkedin.com/in/cristian-de-jesus-juvinao-perez-864755315/" title="linkedin" target="_blank">
+        <img src="img/icons8-linkedin-48.webp" alt="Linkedin" />
+      </a>
+    </button>
+    <!-- Botón principal para cambiar tema oscuro/claro -->
+    <button id="theme-toggle" class="theme-toggle" aria-label="Cambiar tema">
+      🌙
+    </button>
+  </div>
+
+  <!-- ========================= MAIN ========================= -->
+  <main>
+    <!-- ========================= SECCIÓN INTRODUCCIÓN ========================= -->
+    <section class="intro">
+      <div class="intro-container">
+
+        <div class="intro-texts">
+          <h2>Hola — soy <span class="highlight">Cristian</span></h2>
+          <p>
+            Me dedico al desarrollo de soluciones web y móviles, creando aplicaciones y sitios que combinan rendimiento,
+            diseño y funcionalidad. Mi enfoque está en ofrecer experiencias atractivas y efectivas que generen
+            resultados reales.
+          </p>
+          <!-- 🧾 Botón de hoja de vida -->
+          <a href="docs/HojaDeVida_CristianJuvinao.pdf" class="cv-btn" target="_blank" download>
+            <spam>Ver Hoja de Vida </spam>
+          </a>
+        </div>
+
+        <!-- Imagen de presentación -->
+        <div class="intro-image">
+          <img src="img/superman.webp" alt="Cristian Juvinao" class="avatar-img posicion" loading="lazy">
+          <div class="glow"></div> <!-- efecto de resplandor -->
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ========================= SECCIÓN TARJETAS ========================= -->
+    <section class="cards" id="car">
+      <!-- CARD 1: Programador / Sobre mí -->
+      <article class="card" id="card-dev" tabindex="0" aria-expanded="false" role="button">
+        <div class="title">
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" aria-hidden>
+            <rect x="1.5" y="1.5" width="21" height="21" rx="6" stroke="url(#g)" stroke-width="1.2" />
+            <defs>
+              <linearGradient id="g" x1="0" x2="1">
+                <stop offset="0" stop-color="#00d4ff" />
+                <stop offset="1" stop-color="#6a00ff" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <div>
+            <h3>Sobre Mi</h3>
+            <div class="meta">Frontend — React, Next.js, HTML, CSS, JS</div>
+          </div>
+          <!-- Botón desplegable -->
+          <button class="toggle-btn">
+            <img src="img/icons8-chevron-96.png" alt="Desplegar info" />
+          </button>
+        </div>
+
+        <div class="content">
+          <div class="reveal">
+            <p style="margin-top:10px;color:var(--muted)">
+              Soy <span class="highlight">Cristian Juvinao</span>, desarrollador web colombiano apasionado por la
+              tecnología, el diseño y la creación de experiencias digitales con impacto. Combino creatividad con lógica
+              para desarrollar interfaces modernas, intuitivas y con identidad propia.
+            </p>
+            <h4 style="margin-top:16px">Mis habilidades</h4>
+            <div class="skills" aria-hidden>
+              <span class="skill">HTML</span>
+              <span class="skill">CSS / Animaciones</span>
+              <span class="skill">JavaScript</span>
+              <span class="skill">React</span>
+              <span class="skill">Three.js</span>
+              <span class="skill">Git / GitHub</span>
+              <span class="skill">UX / UI</span>
+              <span class="skill">Responsive Design</span>
+            </div>
+            <h4 style="margin-top:16px">Mi estilo de trabajo</h4>
+            <ul style="color:var(--muted);margin-top:8px;line-height:1.6;">
+              <li>Enfocado en el detalle visual y la experiencia del usuario.</li>
+              <li>Metódico, organizado y amante del código limpio.</li>
+              <li>Trabajo bien en equipo, pero también soy independiente y proactivo.</li>
+            </ul>
+            <div class="actions" style="margin-top:20px;">
+              <button class="btn" onclick="openLink('https://github.com/cristianjuvinao')">Ver GitHub</button>
+              <button class="btn ghost" onclick="showContact()">Contactar</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- CARD 2: Proyectos de Desarrollo -->
+      <article class="card" id="card-dev-projects" tabindex="0" aria-expanded="false" role="button">
+        <div class="title">
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" aria-hidden>
+            <circle cx="12" cy="12" r="10" stroke="url(#g-dev)" stroke-width="1.2" />
+            <defs>
+              <linearGradient id="g-dev" x1="0" x2="1">
+                <stop offset="0" stop-color="#fff93d" />
+                <stop offset="1" stop-color="#ff6a00" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <div>
+            <h3>Mis proyectos</h3>
+            <div class="meta">Aqui Encontraras los Proyectos</div>
+          </div>
+          <!-- Botón desplegable -->
+          <button class="toggle-btn">
+            <img src="img/icons8-chevron-96.png" alt="Desplegar info" />
+          </button>
+        </div>
+
+        <div class="content">
+          <div class="reveal">
+            <div class="projects">
+              <div class="project" data-project="portafolio-3d">
+                <div class="thumb">3D</div>
+                <div class="info">
+                  <h4>Portafolio 3D Interactivo</h4>
+                  <p>Desarrollado con Three.js y React. Animaciones suaves y minimalismo.</p>
+                </div>
+              </div>
+              <div class="project" data-project="ceasy">
+                <div class="thumb">CE</div>
+                <div class="info">
+                  <h4>Ceasy</h4>
+                  <p>App de estadística con exportación de tablas y gráficos dinámicos.</p>
+                </div>
+              </div>
+              <div class="project" data-project="ceasy-2">
+                <div class="thumb">CE</div>
+                <div class="info">
+                  <h4>Ceasy</h4>
+                  <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Saepe, ab.</p>
+                </div>
+              </div>
+              <div class="project" data-project="ceasy-3">
+                <div class="thumb">CE</div>
+                <div class="info">
+                  <h4>Ceasy</h4>
+                  <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Saepe, ab.</p>
+                </div>
+              </div>
+              <div class="project" data-project="diseno-ui-musica">
+                <div class="thumb">AM</div>
+                <div class="info">
+                  <h4>Diseño UI - App de Música</h4>
+                  <p>Interfaz inspirada en Spotify.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ========================= FOOTER ========================= -->
+    <footer>
+      © Cristian Juvinao — Portafolio interactivo
+    </footer>
+
+    <!-- ========================= SCRIPTS ========================= -->
+    <script src="js/cards.js"></script> <!-- Funciones para abrir/cerrar las cards -->
+    <script src="js/theme.js"></script> <!-- Lógica de tema oscuro/claro -->
+</body>
+
+</html>
